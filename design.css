@@ -1,0 +1,12 @@
+#Card{
+ display: flex;
+ justify-content: center;
+ gap: 20px;
+ width: 120px;
+ min-height: 600px;
+ background-color: bisque;
+ backdrop-filter: blur();
+ border-radius: 10px;
+ max-width: 100%;
+ align-items: stretch;
+}
